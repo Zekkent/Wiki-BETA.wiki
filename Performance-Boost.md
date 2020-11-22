@@ -5,7 +5,7 @@ For those who use the public build, you can use [an extension](https://github.co
 * [Upgrade NWJS](https://forums.rpgmakerweb.com/index.php?threads/rmmv-tips-upgrade-nwjs-and-chromium-67-68-64bits.96908/) to the newest version
 * [Upgrade Pixi](https://forums.rpgmakerweb.com/index.php?threads/guide-to-upgrade-mv-to-pixi-v5.123317/) (_haven't tested yet_)
 * Adjust some parameter that can give you some performance boost :
-  * Turn ON the _Performance Skill Panel_ parameter (⚠️ _Only for build 1210 and higher_)
+  * Turn ON the _Performance Skill Panel_ parameter (⚠️ _Only for build 1210 and higher_) <img src="image/PerformanceSkillPanel.png">
   * Turn OFF the _Advanced Pathfinding_ parameter
   * Higher value for _AI Think Interval_ parameter (_Optional_)
   * Turn OFF the _Auto Refresh_ parameter for Inventory and Skill (_Optional_)
