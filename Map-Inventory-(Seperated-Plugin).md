@@ -8,12 +8,12 @@ Some note that you might want to know about this plugin : <br>
 ⚠️ This plugin is not working together with Alpha ABS, so if you already use that you don't need Map Inventory Plugin <br>
 
 ### Installation
-1. Unzip the file that you downloaded
-2. Copy the _data_ and _img_ folder and then paste it into your project folder
+1. Extract the file that you downloaded
+2. Copy the _data_ and _img_ folder and then paste it into your project folder <br><br>
    <img src="https://github.com/Zekkent/Wiki/blob/main/image/dataimg.png"><br>
-3. Copy the PKD_MapInventory.js and paste it into _Your Project Folder_/js/plugins/
+3. Copy the PKD_MapInventory.js and paste it into _Your Project Folder_/js/plugins/ <br><br>
    <img src="https://github.com/Zekkent/Wiki/blob/main/image/js.png">
-4. Load the plugin in the plugin manager <br>
+4. Load the plugin in the plugin manager <br><br>
    <img src="https://github.com/Zekkent/Wiki/blob/main/image/PluginManagerInventory.jpg">
 
 ### Getting Started
