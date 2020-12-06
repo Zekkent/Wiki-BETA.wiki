@@ -5,7 +5,7 @@ Some note that you might want to know about this plugin: <br>
 ⚠️ At the moment, this plugin is intended to work with a mouse <br>
 ⚠️ Since build 1.5, _PKD_MapInventory.js_ work for both _RPG Maker MV_ and _MZ_ <br>
 ⚠️ By default, map inventory doesn't have a sound effect when opened. But you can add them by editing the .json setting file <br>
-⚠️ This plugin is not working together with Alpha ABS, so if you already use that you don't need Map Inventory Plugin <br>
+⚠️ This plugin is not working together with _Alpha ABS Plugin_, so if you already use that you don't need _Map Inventory Plugin_ <br>
 
 <hr>
 
@@ -25,7 +25,7 @@ Some note that you might want to know about this plugin: <br>
 ### Visual Chest
 There are two types of Visual Chest
 * _Visual Chest_: A visual chest where you could choose which item you wanted to take and which one you don't. This chest can only be opened once. Otherwise, the chest won't work as it intended to be and will spawn infinite items. <br><br>
-To create this chest you can use plugin command ```ABS VisualChest``` followed by 4 event command you wanted to add: ```Change Gold```, ```Change Items```, ```Change Weapon```, or ```Change Armor``` <br><br>
+To create this chest you can use plugin command ```ABS VisualChest``` followed by 4 event command that you wanted to add: ```Change Gold```, ```Change Items```, ```Change Weapon```, or ```Change Armor``` <br><br>
 ⚠️ ```Change Gold``` only work with Map Inventory on build 1.7 and higher<br>
 ⚠️ After creating _Visual Chest_, you have to add a self switch, so the _Visual Chest_ won't spawn unlimited items <br><br>
 <img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest.jpg"><br><br>
