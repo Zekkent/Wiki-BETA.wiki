@@ -1,1 +1,1 @@
-Welcome to the Wiki wiki!
+Welcome to the KD Plugins Library's BETA Wiki!
