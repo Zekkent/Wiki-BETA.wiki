@@ -11,7 +11,7 @@ Some note that you might want to know about this plugin: <br>
 
 ### Installation
 1. Extract the file that you have downloaded
-2. Copy the _data_ and _img_ folder and then paste it into your project folder <br><br>
+2. Copy the _data_ and _img_ folder and then paste it into _your project folder_ <br><br>
    <img src="https://github.com/Zekkent/Wiki/blob/main/image/dataimg.png"><br><br>
 3. Copy the PKD_MapInventory.js and paste it into _Your Project Folder_/js/plugins/ <br><br>
    <img src="https://github.com/Zekkent/Wiki/blob/main/image/js.png"><br><br>
