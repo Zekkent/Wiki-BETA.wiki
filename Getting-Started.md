@@ -16,4 +16,10 @@ Some note that you might want to know about this plugin: <br>
 3. Copy the PKD_MapInventory.js and paste it into _Your Project Folder_/js/plugins/ <br><br>
    <img src="https://github.com/Zekkent/Wiki/blob/main/image/js.png"><br><br>
 4. Load the plugin in the plugin manager <br><br>
-   <img src="https://github.com/Zekkent/Wiki/blob/main/image/PluginManagerInventory.jpg">
+   <img src="https://github.com/Zekkent/Wiki/blob/main/image/PluginManagerInventory.jpg"><br><br>
+5. Playtest your game <br>
+
+<hr>
+
+By default, you can open the Map Inventory by pressing "i" on the keyboard. But you can change it in the plugin parameter.<br><br>
+<img src="https://github.com/Zekkent/Wiki-BETA/blob/main/image/OpenInventory.jpg">
