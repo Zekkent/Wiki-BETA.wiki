@@ -22,5 +22,6 @@ Some note that you might want to know about this plugin: <br>
 
 <hr>
 
+### Getting Started
 By default, you can open the Map Inventory by pressing "i" on the keyboard. But you can change it in the plugin parameter.<br><br>
 <img src="https://github.com/Zekkent/Wiki-BETA/blob/main/image/OpenInventory.jpg">
