@@ -4,6 +4,7 @@ Map Inventory is a plugin that adds a new interactive inventory that has a grid 
 Some note that you might want to know about this plugin: <br>
 ⚠️ At the moment, this plugin is intended to work with a mouse <br>
 ⚠️ Since build 1.5, _PKD_MapInventory.js_ work for both _RPG Maker MV_ and _MZ_ <br>
+⚠️ Map Inventory's visual setting file (.json) located in the _data/PKD_MapInventorySettings.json_ <br>
 ⚠️ By default, map inventory doesn't have a sound effect when opened. But you can add them by editing the .json setting file <br>
 ⚠️ This plugin is not working together with _Alpha ABS Plugin_, so if you already use that you don't need _Map Inventory Plugin_ <br>
 
