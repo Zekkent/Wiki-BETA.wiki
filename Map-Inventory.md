@@ -7,6 +7,7 @@ Some note that you might want to know about this plugin: <br>
 ⚠️ Map Inventory's visual setting file (.json) located in the _data/PKD_MapInventorySettings.json_ <br>
 ⚠️ By default, map inventory doesn't have a sound effect when opened. But you can add them by editing the .json setting file <br>
 ⚠️ This plugin is not working together with _Alpha ABS Plugin_, so if you already use that you don't need _Map Inventory Plugin_ <br>
+⚠️ Due to the different plugin command systems in MZ, the MV plugin command won't work in MZ. So, for MZ extra script calls have been added that imitate the plugin commands functionality (_See the plugin Help section_)
 
 <hr>
 
