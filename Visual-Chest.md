@@ -32,3 +32,8 @@ To create a _Visual Chest Stored_ basically it is the same as creating _Visual C
 You can also give a name to the _Visual Chest Stored_. The method and the result are also the same as _Visual Chest_. <br>
 ```VisualChestStored StoredOne``` would result in: <br><br>
 ![StoredOne](https://github.com/Zekkent/Wiki/blob/main/image/StoredOne.jpg)
+
+<hr>
+
+### Visual Chest Stored for Specific Item
+You can create _Visual Chest Stored_ that can only store a specific type of item, but first, you need to know about _Custom Item Type_.
