@@ -1,8 +1,11 @@
 ⚠️ Only available in Map Inventory PRO <br>
+⚠️ Available since build 1.3
 
 Item Weight System is a feature of Map Inventory that add a weight functionality to the item. This system will add a new limit to the item that the player brings and introduce a new way the player handles their inventory.
 
 ![Weight](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Weight.png)
+
+![Weight](https://github.com/Zekkent/Wiki-BETA/blob/main/image/WeightNotify.gif)
 
 <hr>
 
@@ -17,5 +20,9 @@ By default, each item has the default weight of 1, but you can modify the weight
 
 ![Weight](https://github.com/Zekkent/Wiki-BETA/blob/main/image/WeightNoteTag.png)
 
+![Weight](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Increase.gif)
 ![Weight](https://github.com/Zekkent/Wiki-BETA/blob/main/image/WeightStore.png)
 
+You can also add some slowdown or other effect when the player is _overweight_ by adjusting the plugin parameter
+
+![Weight](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Slowdown.png)
