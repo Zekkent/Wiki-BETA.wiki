@@ -36,7 +36,7 @@ For example ```ABS VisualChest Treasure``` would result in: <br><br>
 <hr>
 
 ### Visual Chest Stored for Specific Item
-You can create _Visual Chest Stored_ that can only store a specific type of item, but first, you need to know about _[Custom Item Type](https://github.com/Zekkent/Wiki-BETA/wiki/Map-Inventory#custom-item-types)_. To create it, you just have to add the second parameter after _chest name_. <br><br>
+You can create _Visual Chest Stored_ that can only store a specific type of item, but first, you need to know about _[Custom Item Type](https://github.com/Zekkent/Wiki-BETA/wiki/Custom-Item-Types)_. To create it, you just have to add the second parameter after _chest name_. <br><br>
 Plugin Command: ```VisualChestStored NAME TYPE|TYPE```
   * ```NAME``` - The name of the chest
   * ```TYPE``` - Item types that are allowed to be stored in this chest
