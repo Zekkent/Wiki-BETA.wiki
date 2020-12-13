@@ -1,4 +1,4 @@
-⚠️ Only available in Map Inventory PRO <br><br>
+⚠️ Only available in Map Inventory PRO <br>
 
 Item Weight System is a feature of Map Inventory that add a weight functionality to the item. This system will add a new limit to the item that the player brings and introduce a new way the player handles their inventory.
 
