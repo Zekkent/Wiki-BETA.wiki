@@ -1,4 +1,5 @@
-⚠️ Only available in Map Inventory PRO
+⚠️ Only available in Map Inventory PRO <br>
+⚠️ Setting file for _Visual Chest_ was located in the 📁/data/PKD_UserChestSettings.json
 
 Player Storage is a special chest where the player can take and store their items. Some note that you might want to know about player storage:
 1. You can only have one _User Chest_, if you create more than one they will share the same items
