@@ -1,4 +1,4 @@
-⚠️ Only available in Map Inventory PRO
+⚠️ Only available in Map Inventory PRO <br>
 ⚠️ Available since build 1.6
 
 Hot Bar is a bar that mainly functioned as a shortcut to quickly access/use important items. To assign an item to the hot bar, you just have to drag the item you want to the hot bar. And to access it, you just have to press the button that corresponds to the hot bar or click on it. 
