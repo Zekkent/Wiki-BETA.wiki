@@ -36,4 +36,11 @@ You can also give a name to the _Visual Chest Stored_. The method and the result
 <hr>
 
 ### Visual Chest Stored for Specific Item
-You can create _Visual Chest Stored_ that can only store a specific type of item, but first, you need to know about _Custom Item Type_.
+You can create _Visual Chest Stored_ that can only store a specific type of item, but first, you need to know about _Custom Item Type_. To create it, you just have to add the second parameter after _chest name_. <br><br>
+Plugin Command: ```VisualChestStored NAME TYPE|TYPE```
+  * ```NAME``` - The name of the chest
+  * ```TYPE``` - Item types that are allowed to be stored in this chest
+  * ``` | ```  - Separator, if you want to allow to store multiple types of item <br><br>
+
+For Example: ```VisualChestStored Ammunition Ammo|Grenade``` would result in : <br><br>
+![StoredOne](https://github.com/Zekkent/Wiki/blob/main/image/Typed%20Chests.png)
