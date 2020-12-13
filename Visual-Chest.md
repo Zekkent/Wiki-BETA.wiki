@@ -10,7 +10,7 @@ To create this chest you can use plugin command ```ABS VisualChest``` followed b
 ⚠️ ```Change Gold``` only work with Map Inventory on build 1.7 and higher<br>
 ⚠️ After creating _Visual Chest_, you <b>have to add a self switch</b>, so the _Visual Chest_ won't spawn unlimited items <br>
 <img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%201.jpg" width="49%">
-<img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%202.jpg" width="49%"><br><br>
+<img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%202.jpg" width="49%">
 You can also give a name to the chest by adding a name parameter after the plugin command: ```ABS VisualChest NAME``` <br>
 For example ```ABS VisualChest Treasure``` would result in: <br><br>
-  <img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%20Name.png">
+<img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%20Name.png">
