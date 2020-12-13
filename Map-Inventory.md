@@ -26,3 +26,11 @@ Some note that you might want to know about this plugin: <br>
 ### Getting Started
 By default, you can open the _Map Inventory_ by pressing "i" on the keyboard. But you can change it in the plugin parameter.<br><br>
 <img src="https://github.com/Zekkent/Wiki-BETA/blob/main/image/OpenInventory.jpg">
+
+<hr>
+
+### Custom Item Types
+By default, Map Inventory categorizes item types by default RPG Maker item types. <br><br>
+![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes2.jpg)&nbsp
+![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes.jpg)&nbsp
+![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes3.jpg)
