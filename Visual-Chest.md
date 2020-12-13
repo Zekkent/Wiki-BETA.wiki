@@ -10,12 +10,12 @@ To create this chest you can use plugin command ```ABS VisualChest``` followed b
 ⚠️ ```Change Gold``` only work with Map Inventory on build 1.7 and higher<br>
 ⚠️ After creating _Visual Chest_, you <b>have to add a self switch</b>, so the _Visual Chest_ won't spawn unlimited items <br><br>
 
-![Visual Chest 1](https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%201.jpg)
-![Visual Chest 2](https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%202.jpg)
+  ![Visual Chest 1](https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%201.jpg)
+  ![Visual Chest 2](https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%202.jpg)
 
-You can also give a name to the chest by adding a name parameter after the plugin command: ```ABS VisualChest NAME``` <br>
+  You can also give a name to the chest by adding a name parameter after the plugin command: ```ABS VisualChest NAME``` <br>
 For example ```ABS VisualChest Treasure``` would result in: <br><br>
-<img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%20Name.png"><br>
+  <img src="https://github.com/Zekkent/Wiki/blob/main/image/Visual%20Chest%20Name.png"><br>
 
 * _Visual Chest Stored_: a chest where the player could choose which item they wanted to take, a chest where the player can throw some items that they didn't want, and a chest that can be opened multiple times. This chest can remember the last item in this chest, so the player can take some items, close them, and then take the remaining ones. <br>
 ⚠️ Stored Visual Chests increase the size of the player's save data (save file) and memory, as they store all their items in memory <br>
@@ -24,14 +24,14 @@ For example ```ABS VisualChest Treasure``` would result in: <br><br>
   * ```uAPI.clearStoredChestsOnMap()``` - clear all chests on current map
   * ```uAPI.clearStoredChestsOnMap(MAP_ID)``` - clear all chests on map MAP_ID
 
-TIP: If the player never returns to the current map that has many opened stored chests, just call uAPI.clearStoredChestsOnMap() before transfer player from this map. <br>
+  TIP: If the player never returns to the current map that has many opened stored chests, just call uAPI.clearStoredChestsOnMap() before transfer player from this map. <br>
 
-To create a _Visual Chest Stored_ basically it is the same as creating _Visual Chest_ but now you will use ```VisualChestStored``` plugin command. Also, you don't need to use _self switch_ anymore. <br><br>
-![Visual Chest Stored](https://github.com/Zekkent/Wiki/blob/main/image/VisualChestStored.jpg) <br><br>
+  To create a _Visual Chest Stored_ basically it is the same as creating _Visual Chest_ but now you will use ```VisualChestStored``` plugin command. Also, you don't need to use _self switch_ anymore. <br><br>
+  ![Visual Chest Stored](https://github.com/Zekkent/Wiki/blob/main/image/VisualChestStored.jpg) <br><br>
 
-You can also give a name to the _Visual Chest Stored_. The method and the result are also the same as _Visual Chest_. <br>
-```VisualChestStored StoredOne``` would result in: <br><br>
-![StoredOne](https://github.com/Zekkent/Wiki/blob/main/image/StoredOne.jpg)
+  You can also give a name to the _Visual Chest Stored_. The method and the result are also the same as _Visual Chest_. <br>
+  ```VisualChestStored StoredOne``` would result in: <br><br>
+  ![StoredOne](https://github.com/Zekkent/Wiki/blob/main/image/StoredOne.jpg)
 
 <hr>
 
