@@ -31,6 +31,6 @@ By default, you can open the _Map Inventory_ by pressing "i" on the keyboard. Bu
 
 ### Custom Item Types
 By default, Map Inventory categorizes item types by default RPG Maker item types. <br><br>
-![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes2.jpg)&nbsp
-![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes.jpg)&nbsp
+![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes2.jpg)
+![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes.jpg)
 ![Default Type](https://github.com/Zekkent/Wiki/blob/main/image/DefaultTypes3.jpg)
