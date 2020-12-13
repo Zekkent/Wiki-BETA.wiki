@@ -32,6 +32,7 @@ Just set the categories that you wanted to hide to "false". Also, don't forget t
 
   ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/CategoryHide.jpg)
   ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Category.jpg)
+  ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/CategoryMargin.jpg)
 
 * If you hover over equipment (weapon or armor) and then scroll using the mouse you will see an _Equipment’s statistic table_. <br>
 You can show full stats with _Equipment’s statistic table_ or just show the stats that you get from that equipment.
