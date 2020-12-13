@@ -4,6 +4,8 @@ Item Weight System is a feature of Map Inventory that add a weight functionality
 
 ![Weight](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Weight.png)
 
+<hr>
+
 ### Getting Started
 The first thing that you have to do to activate the _Weight System_ is to make sure that the _Weight system parameter_ is ON (true), and then you have to set the _Max Weight Variable_ for the weight system. This variable will be used to store the number of the maximum weight that the player can hold. <br>
 
