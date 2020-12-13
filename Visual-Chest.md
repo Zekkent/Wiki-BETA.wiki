@@ -1,6 +1,6 @@
 ⚠️ Only available in Map Inventory PRO <br>
 ⚠️ Setting file for _Visual Chest_ was located in the 📁/data/PKD_MapChestSettings.json <br>
-⚠️ Please keep in mind that Visual Chest is different from Player Storage, especially _Visual Chest Stored_.
+⚠️ Please keep in mind that Visual Chest is different from [Player Storage](https://github.com/Zekkent/Wiki-BETA/wiki/Player-Storage), especially _Visual Chest Stored_.
 <br><br>
 Visual Chest is a feature of _Map Inventory_ that allows you to create a chest that makes the player can choose which item they wanted to take from a chest. This is a better reward system compared to the chest that you could create in the RPG Maker using the ```Change Item``` event that forces the player to take all of the rewards. The common usage of _Visual Chest_ is to be used for a chest that contains treasure in a place such as a dungeon. <br>
 
