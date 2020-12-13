@@ -26,4 +26,9 @@ For example ```ABS VisualChest Treasure``` would result in: <br><br>
 
 TIP: If the player never returns to the current map that has many opened stored chests, just call uAPI.clearStoredChestsOnMap() before transfer player from this map. <br>
 
-To create a _Visual Chest Stored_ basically it is the same as creating _Visual Chest_ but now you will use ```VisualChestStored``` plugin command. Also, you don't need to use _self switch_ anymore.
+To create a _Visual Chest Stored_ basically it is the same as creating _Visual Chest_ but now you will use ```VisualChestStored``` plugin command. Also, you don't need to use _self switch_ anymore. <br><br>
+![Visual Chest Stored](https://github.com/Zekkent/Wiki/blob/main/image/VisualChestStored.jpg) <br><br>
+
+You can also give a name to the _Visual Chest Stored_. The method and the result are also the same as _Visual Chest_. <br>
+```VisualChestStored StoredOne``` would result in: <br><br>
+![StoredOne](https://github.com/Zekkent/Wiki/blob/main/image/StoredOne.jpg)
