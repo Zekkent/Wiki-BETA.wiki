@@ -24,11 +24,22 @@ Some note that you might want to know about this plugin: <br>
 <hr>
 
 ### Getting Started
-By default, you can open the _Map Inventory_ by pressing "i" on the keyboard. But you can change it in the plugin parameter.<br><br>
-<img src="https://github.com/Zekkent/Wiki-BETA/blob/main/image/OpenInventory.jpg">
+* By default, you can open the _Map Inventory_ by pressing "i" on the keyboard. But you can change it in the plugin parameter.<br><br>
+  <img src="https://github.com/Zekkent/Wiki-BETA/blob/main/image/OpenInventory.jpg">
 
-You can also hide some categories if you want by editing the setting file (.json) that located in the 📁/data/PKD_MapInventorySettings.json <br>
+* You can also hide some categories if you want by editing the setting file (.json) that located in the 📁/data/PKD_MapInventorySettings.json <br>
 Just set the categories that you wanted to hide to "false". Also, don't forget to edit the position of the categories, because when you hide certain categories, they will not be centered anymore.
 
-![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/CategoryHide.jpg)
-![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Category.jpg)
+  ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/CategoryHide.jpg)
+  ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Category.jpg)
+
+* If you hover over equipment (weapon or armor) and then scroll using the mouse you will see an _Equipment’s statistic table_. <br>
+You can show full stats with _Equipment’s statistic table_ or just show the stats that you get from that equipment.
+
+  ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/StatsParam.png)
+
+  _Equipment’s statistic table_ works differently when you have only one hero or the entire party. _Equipment’s statistic table_ also work differently on equipped and unequipped items.
+
+  ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Table1.png)
+
+  ![Category](https://github.com/Zekkent/Wiki-BETA/blob/main/image/Table2.png)
