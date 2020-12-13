@@ -4,6 +4,7 @@ Item Quality System is a feature of _Map Inventory_ that can differ the rarity o
 
 <hr>
 
+### Getting Started
 ![Quality](https://github.com/Zekkent/Wiki-BETA/blob/main/image/AIOQuality.png)<br><br>
 ![QualityPics](https://github.com/Zekkent/Wiki-BETA/blob/main/image/QualityPics.jpg)
 
